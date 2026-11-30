@@ -27,3 +27,5 @@ extra01/traces/
 .idea/
 .vscode/
 .DS_Store
+
+tmp/
