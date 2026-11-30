@@ -2,8 +2,8 @@
 
 在 tool_call.py 的基础上多给模型一个工具，让它先看目录，再决定读哪个文件。
 和 tool_call.py 一样只处理一轮，所以最后会打印"模型还想再调工具"和它挑中的文件。
-运行：uv run day02/solutions/list_files.py
-      uv run day02/solutions/list_files.py "测试是怎么写的？"
+运行：uv run day02/tests/list_files.py
+      uv run day02/tests/list_files.py "测试是怎么写的？"
 """
 
 import json

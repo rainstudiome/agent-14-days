@@ -29,7 +29,7 @@ system = {"role": "system", "content": "你是一个只用文言文回答的助�
 手动聊 10 轮也行，嫌麻烦可以直接跑写好的脚本 [`token_growth.py`](token_growth.py)，它自动问 10 个问题，每轮打印输入 token 和比上一轮多了多少：
 
 ```bash
-uv run day01/solutions/token_growth.py
+uv run day01/tests/token_growth.py
 ```
 
 我用 `deepseek-flash` 跑的一次结果（你跑出来的数字会不一样）：

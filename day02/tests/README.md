@@ -7,7 +7,7 @@
 代码：[`list_files.py`](list_files.py)
 
 ```bash
-uv run day02/solutions/list_files.py
+uv run day02/tests/list_files.py
 ```
 
 和 `tool_call.py` 比，改了三处。
@@ -87,7 +87,7 @@ result = FUNCTIONS[call.function.name](**args)
 代码：[`usage.py`](usage.py)
 
 ```bash
-uv run day02/solutions/usage.py
+uv run day02/tests/usage.py
 ```
 
 改法很简单：两次请求分别存成 `resp1`、`resp2`，打印各自的 `usage`，再相减。我用 `deepseek-flash` 跑的一次结果：
@@ -118,7 +118,7 @@ uv run day02/solutions/usage.py
 1. **工具结果越长，第二次越贵。** sample_repo 的 README 很短，只多了几百个 token。换一个问题让它读长一点的文件：
 
    ```bash
-   uv run day02/solutions/usage.py "docs/api.md 里有哪些接口？"
+   uv run day02/tests/usage.py "docs/api.md 里有哪些接口？"
    ```
 
    我跑的那次，api.md 有 4404 个字符，第二次请求的输入从 332 涨到了 2223，多了 1891 个 token。真实项目里一个源文件几千行，读一次就是几万 token。第 4 天的"分段读"就是为这个准备的。
@@ -130,8 +130,8 @@ uv run day02/solutions/usage.py
 代码：[`no_description.py`](no_description.py)
 
 ```bash
-uv run day02/solutions/no_description.py           # 删掉 description，名字还是 read_file、path
-uv run day02/solutions/no_description.py --vague   # 连名字也换成 tool_1、x
+uv run day02/tests/no_description.py           # 删掉 description，名字还是 read_file、path
+uv run day02/tests/no_description.py --vague   # 连名字也换成 tool_1、x
 ```
 
 脚本把工具和参数的 description 全删了，只剩名字和类型：

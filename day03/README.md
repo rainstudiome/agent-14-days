@@ -314,6 +314,8 @@ uv run day03/agent.py "笔记太长时，接口返回什么状态码？"
    提示：在 `msg = resp.choices[0].message` 下面加一行 `print(resp.usage.prompt_tokens)`。
 2. 问一个要读五个以上文件才能回答的问题，看它从第几轮开始乱：重复读同一个文件、没看就猜，或者用完了轮数。
 
+参考答案和代码在 [`tests/`](tests/) 目录，先自己做一遍再看。
+
 ## 明天
 
 工具设计：Agent 好不好用，一半看工具。顺便用 MCP 把工具做成服务，DeepSeek Harness 可以直接连上来用。
