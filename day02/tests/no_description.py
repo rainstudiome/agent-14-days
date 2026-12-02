@@ -2,9 +2,9 @@
 
 默认：工具名还是 read_file、参数名还是 path，但工具和参数的 description 都删掉了。
 加 --vague：连名字也换成看不出意思的 tool_1 和 x，模型只剩一个空壳可看。
-运行：uv run day02/solutions/no_description.py
-      uv run day02/solutions/no_description.py --vague
-      uv run day02/solutions/no_description.py --vague "一条笔记最多能写多少字？"
+运行：uv run day02/tests/no_description.py
+      uv run day02/tests/no_description.py --vague
+      uv run day02/tests/no_description.py --vague "一条笔记最多能写多少字？"
 """
 
 import json

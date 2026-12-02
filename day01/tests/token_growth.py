@@ -1,8 +1,8 @@
 """第 1 天练习 2 的参考答案：连续聊 10 轮，看输入 token 怎么涨。
 
 自动发 10 个问题，每轮打印输入 token、比上一轮多了多少，最后算一共花了多少输入 token。
-运行：uv run day01/solutions/token_growth.py
-对照：uv run day01/solutions/token_growth.py --no-history  （不带历史，输入 token 基本不涨）
+运行：uv run day01/tests/token_growth.py
+对照：uv run day01/tests/token_growth.py --no-history  （不带历史，输入 token 基本不涨）
 """
 
 import os

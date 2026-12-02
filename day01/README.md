@@ -384,7 +384,7 @@ pip install -r requirements.txt
 3. 换一家模型，或者本机的 Ollama，问同一个问题，比较回答和 token。
    提示：只需要改 `.env`。
 
-参考答案和代码在 [`solutions/`](solutions/) 目录，先自己做一遍再看。
+参考答案和代码在 [`tests/`](tests/) 目录，先自己做一遍再看。
 
 ## 明天
 

@@ -1,8 +1,8 @@
 """第 2 天练习 2 的参考答案：打印两次请求的 usage，看第二次多花了多少 token。
 
 流程和 tool_call.py 一样，只是不打印消息全文，改成打印每次请求的 token 用量。
-运行：uv run day02/solutions/usage.py
-      uv run day02/solutions/usage.py "docs/api.md 里有哪些接口？"
+运行：uv run day02/tests/usage.py
+      uv run day02/tests/usage.py "docs/api.md 里有哪些接口？"
 """
 
 import json
